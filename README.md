@@ -1,16 +1,4 @@
 # flutter_car_installmemt_app
 
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="300" " alt="localhost_56320_(iPhone 14 Pro Max)" src="https://github.com/user-attachments/assets/8d734fc5-1051-4652-952e-bdd2026dc9d8" />
+<img width="300" " alt="localhost_56320_(iPhone 14 Pro Max) (1)" src="https://github.com/user-attachments/assets/56df92f6-b32d-44c1-be5d-48d51d1d1d42" />
